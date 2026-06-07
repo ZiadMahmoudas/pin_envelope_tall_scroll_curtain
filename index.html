@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tall Natural Envelope Reveal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-locked">
+  <div class="opening-scene" id="openingScene" aria-label="Envelope opening animation">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="glow glow-a" aria-hidden="true"></div>
+    <div class="glow glow-b" aria-hidden="true"></div>
+    <p class="scene-label scene-top">Tap the seal to open the invitation</p>
+
+    <section class="envelope-stage" id="envelopeStage">
+      <div class="floor-shadow" aria-hidden="true"></div>
+
+      <article class="envelope" id="envelope" aria-label="Tall closed envelope">
+        <div class="inside-cavity" aria-hidden="true"></div>
+
+        <div class="letter" id="letter" aria-hidden="true">
+          <span>Private Invitation</span>
+          <h2>Omar<br><em>&amp;</em><br>Laila</h2>
+          <p>Friday evening · Garden Hall · 8:30 PM</p>
+        </div>
+
+        <div class="envelope-body" aria-hidden="true"></div>
+        <div class="side-line side-left" aria-hidden="true"></div>
+        <div class="side-line side-right" aria-hidden="true"></div>
+        <div class="bottom-flap" aria-hidden="true"></div>
+        <div class="front-pocket" aria-hidden="true"></div>
+        <div class="top-flap" aria-hidden="true"></div>
+
+        <div class="front-text" id="frontText" aria-hidden="true">
+          <span>Wedding Invitation</span>
+          <h1>Omar<br><em>&amp;</em><br>Laila</h1>
+          <p>Tap the golden seal</p>
+          <small>08 August · Garden Hall</small>
+        </div>
+
+        <button class="seal" id="sealButton" aria-label="Open envelope">
+          <span class="seal-glow"></span>
+          <span class="seal-star">✦</span>
+        </button>
+      </article>
+    </section>
+
+    <p class="scene-label scene-bottom">The envelope opens naturally, then the letter becomes the main reveal.</p>
+
+    <div class="curtain curtain-left" aria-hidden="true"></div>
+    <div class="curtain curtain-right" aria-hidden="true"></div>
+  </div>
+
+  <main class="site" id="site" aria-hidden="true">
+    <nav class="site-nav">
+      <strong>Omar & Laila</strong>
+      <div>
+        <a href="#story">Story</a>
+        <a href="#details">Details</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#rsvp">RSVP</a>
+      </div>
+    </nav>
+
+    <section class="hero section-wrap">
+      <span class="mini">Wedding Celebration</span>
+      <h2>A night made for warm memories.</h2>
+      <p>This is the real scrollable website after the envelope intro. Add your full invitation sections, animations, gallery, map, and RSVP form here.</p>
+      <div class="actions">
+        <a class="btn primary" href="#rsvp">Confirm Attendance</a>
+        <a class="btn ghost" href="#details">View Details</a>
+      </div>
+    </section>
+
+    <section class="story section-wrap" id="story">
+      <div class="section-heading">
+        <span class="mini">Our Story</span>
+        <h3>An elegant journey from envelope to website.</h3>
+      </div>
+      <div class="cards">
+        <article><span>01</span><h4>Opening</h4><p>A tall envelope with front text, natural flap motion, and a hidden letter.</p></article>
+        <article><span>02</span><h4>Reveal</h4><p>The envelope pieces fade away cleanly while the letter stays visible.</p></article>
+        <article><span>03</span><h4>Website</h4><p>A full scrolling website appears behind the vertical curtain transition.</p></article>
+      </div>
+    </section>
+
+    <section class="details section-wrap panel" id="details">
+      <div class="section-heading centered">
+        <span class="mini">Details</span>
+        <h3>Everything guests need.</h3>
+      </div>
+      <div class="details-grid">
+        <div><span>Date</span><strong>08 Aug</strong></div>
+        <div><span>Time</span><strong>8:30 PM</strong></div>
+        <div><span>Venue</span><strong>Garden Hall</strong></div>
+        <div><span>Dress Code</span><strong>Formal</strong></div>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap" id="gallery">
+      <div class="section-heading">
+        <span class="mini">Gallery</span>
+        <h3>Soft elegant visual blocks.</h3>
+      </div>
+      <div class="gallery-grid">
+        <div class="wide"></div><div></div><div></div><div class="tall"></div><div class="wide"></div>
+      </div>
+    </section>
+
+    <section class="rsvp section-wrap panel" id="rsvp">
+      <div class="section-heading centered">
+        <span class="mini">RSVP</span>
+        <h3>Confirm your attendance.</h3>
+      </div>
+      <form class="form">
+        <input type="text" placeholder="Your name" aria-label="Your name">
+        <input type="email" placeholder="Email address" aria-label="Email address">
+        <select aria-label="Attendance status">
+          <option>Yes, I will attend</option>
+          <option>Sorry, I cannot attend</option>
+        </select>
+        <textarea placeholder="Message" aria-label="Message"></textarea>
+        <button type="button">Send RSVP</button>
+      </form>
+    </section>
+
+    <footer>Made with love · Omar & Laila</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
